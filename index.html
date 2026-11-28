@@ -4,62 +4,85 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>EXE BATTLE</title>
-
 <style>
-body {
-    background: #000;
-    color: white;
-    font-family: Arial, sans-serif;
-    margin: 0;
-    text-align: center;
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:#050505;
+  color:white;
+  font-family:Arial,sans-serif;
 }
-header {
-    background: #101010;
-    padding: 25px;
-    color: #00ff66;
-    font-size: 28px;
-    font-weight: bold;
+header{
+  background:#101010;
+  color:#00ff66;
+  padding:22px;
+  font-size:25px;
+  font-weight:bold;
+  border-bottom:2px solid #00ff66;
 }
-.card {
-    background: #151515;
-    border: 1px solid #00ff66;
-    border-radius: 12px;
-    margin: 20px;
-    padding: 20px;
+.hero{padding:25px 15px}
+.hero h1{color:#00ff66;font-size:30px}
+.hero p{color:#aaa}
+.card{
+  background:#151515;
+  border:1px solid #00ff66;
+  border-radius:14px;
+  margin:15px;
+  padding:20px;
 }
-button {
-    background: #00ff66;
-    color: black;
-    border: none;
-    padding: 14px;
-    border-radius: 8px;
-    font-weight: bold;
-    width: 100%;
+button{
+  background:#00ff66;
+  color:#000;
+  border:0;
+  padding:13px 20px;
+  border-radius:9px;
+  font-weight:bold;
+  font-size:16px;
 }
+h2{color:#00ff66}
+input{
+  width:100%;
+  padding:13px;
+  margin:8px 0;
+  border-radius:8px;
+  border:1px solid #00ff66;
+  background:#222;
+  color:white;
+}
+footer{padding:25px;color:#777}
 </style>
 </head>
-
 <body>
 
-<header>EXE BATTLE 🔥</header>
+<header>⚔️ EXE BATTLE</header>
 
-<div class="card">
-<h2>Free Fire Tournament</h2>
-<p>Welcome to EXE BATTLE</p>
-<button onclick="alert('Tournament coming soon!')">
-JOIN TOURNAMENT
-</button>
+<div class="hero">
+<h1>FREE FIRE TOURNAMENT</h1>
+<p>Join the battle. Become a champion!</p>
 </div>
 
 <div class="card">
-<h2>Upcoming Matches</h2>
-<p>Matches coming soon</p>
+<h2>🏆 Tournament</h2>
+<p>Free Fire Battle Tournament</p>
+<p>Entry Fee: ৳50</p>
+<p>Prize Pool: ৳1000</p>
+<button onclick="alert('Tournament Coming Soon!')">JOIN TOURNAMENT</button>
 </div>
 
 <div class="card">
-<h2>Contact</h2>
-<p>EXE BATTLE BD</p>
+<h2>🎮 Player Registration</h2>
+<input placeholder="Your Player Name">
+<input placeholder="Free Fire UID">
+<input placeholder="Phone Number">
+<button onclick="alert('Registration successful!')">REGISTER NOW</button>
 </div>
+
+<div class="card">
+<h2>🥇 Winner</h2>
+<p>Winner information will be displayed here.</p>
+</div>
+
+<footer>© 2026 EXE BATTLE</footer>
 
 </body>
 </html>
